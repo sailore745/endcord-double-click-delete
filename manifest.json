@@ -7,7 +7,7 @@
       "id": "1253729080344449117"
     }
   ],
-  "main": "src/index.ts",
+  "main": "index.js",
   "vendetta": {
     "icon": "ic_trash_24px"
   }
