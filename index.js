@@ -14,7 +14,8 @@ const DOUBLE_TAP_DELAY = 300;
 
 let unpatch;
 
-export default {
+// Vendetta/Endcord expects the plugin object to be returned directly when unbundled
+({
   onLoad: () => {
     if (!DCDChatManager) return;
 
@@ -48,4 +49,4 @@ export default {
   onUnload: () => {
     if (unpatch) unpatch();
   }
-};
+});
