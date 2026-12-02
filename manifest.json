@@ -1,0 +1,14 @@
+{
+  "name": "Double Click Delete",
+  "description": "Deletes your own messages when double-tapped.",
+  "authors": [
+    {
+      "name": "sailore745",
+      "id": "1253729080344449117"
+    }
+  ],
+  "main": "src/index.ts",
+  "vendetta": {
+    "icon": "ic_trash_24px"
+  }
+}
